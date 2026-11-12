@@ -1,5 +1,5 @@
 {
-  "generated": "2026-10-09",
+  "generated": "2026-11-12",
   "watersheds": {
     "1008000101": {
       "name": "Horse Creek",
@@ -3837,19 +3837,19 @@
           "type": "high",
           "label": "High-confidence polygons (Sierra Nevada model)",
           "drive_url": "https://drive.google.com/uc?export=download&id=173M1NYa-24XuSluaG4m0BNKcbSXqUysM",
-          "size": 19370
+          "size": 19186
         },
         {
           "type": "medium",
           "label": "Medium-confidence polygons (Sierra Nevada model)",
           "drive_url": "https://drive.google.com/uc?export=download&id=1SR6Iwj2NmWn-H3D0KB4gKjnWvcaqFVOK",
-          "size": 42495
+          "size": 53688
         },
         {
           "type": "raster",
           "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
           "drive_url": "https://drive.google.com/uc?export=download&id=1btkEr51FEFxQvRsZrlHOR3awmWEvcueV",
-          "size": 9360185
+          "size": 9731931
         }
       ]
     },
@@ -10302,7 +10302,7 @@
         "name": "",
         "label": "All Sierra Nevada medium-confidence polygons (GeoPackage)",
         "drive_url": "https://drive.google.com/uc?export=download&id=1IkidxDZQjz2MYCi2rskmku0cGpTLAcSN",
-        "size": 91983872
+        "size": 91987968
       }
     ],
     "full": {

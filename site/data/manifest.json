@@ -3813,19 +3813,19 @@
           "type": "high",
           "label": "High-confidence polygons (Sierra Nevada model)",
           "drive_url": "https://drive.google.com/uc?export=download&id=1vdocir3BroLCQr3xsuUaF97bECzjnbhO",
-          "size": 46890
+          "size": 53641
         },
         {
           "type": "medium",
           "label": "Medium-confidence polygons (Sierra Nevada model)",
           "drive_url": "https://drive.google.com/uc?export=download&id=1ylpw6vOGHo3yiooC7jmbGbobJlrpD5i_",
-          "size": 100103
+          "size": 123836
         },
         {
           "type": "raster",
           "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
           "drive_url": "https://drive.google.com/uc?export=download&id=1lwcz4HvyzSHPODmx54tMd0_cR7uBbuUF",
-          "size": 12244521
+          "size": 12661837
         }
       ]
     },
@@ -4005,19 +4005,19 @@
           "type": "high",
           "label": "High-confidence polygons (Sierra Nevada model)",
           "drive_url": "https://drive.google.com/uc?export=download&id=1o7BPBVSNqr4hHBhMCbkLTUdCss3qf0NO",
-          "size": 43475
+          "size": 37004
         },
         {
           "type": "medium",
           "label": "Medium-confidence polygons (Sierra Nevada model)",
           "drive_url": "https://drive.google.com/uc?export=download&id=1HmqFIOYJ5-ZcG5xnOvRZ98OLyGfBWOJF",
-          "size": 159629
+          "size": 165657
         },
         {
           "type": "raster",
           "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
           "drive_url": "https://drive.google.com/uc?export=download&id=181AX7qVwAMXa5yWiZVXff7JQ8ElB8tAi",
-          "size": 12837825
+          "size": 13234831
         }
       ]
     },
@@ -10302,7 +10302,7 @@
         "name": "",
         "label": "All Sierra Nevada medium-confidence polygons (GeoPackage)",
         "drive_url": "https://drive.google.com/uc?export=download&id=1IkidxDZQjz2MYCi2rskmku0cGpTLAcSN",
-        "size": 91987968
+        "size": 92000256
       }
     ],
     "full": {

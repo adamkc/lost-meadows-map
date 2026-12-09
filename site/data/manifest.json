@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-12",
+  "generated": "2026-12-09",
   "watersheds": {
     "1008000101": {
       "name": "Horse Creek",
@@ -286,6 +286,30 @@
           "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
           "drive_url": "https://drive.google.com/uc?export=download&id=1bAGid-ovGQpIPjIeunsL5vdcI_T_VEl4",
           "size": 14422477
+        }
+      ]
+    },
+    "1501000106": {
+      "name": "Bright Angel Creek-Colorado River",
+      "forest": "",
+      "products": [
+        {
+          "type": "high",
+          "label": "High-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1Rh_2m9UgWSymkI_z_aPuqD9xP64Eve96",
+          "size": 78788
+        },
+        {
+          "type": "medium",
+          "label": "Medium-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1gOI7MOsvTiorBz1a80wP9ZDA9zRq2mJ2",
+          "size": 241274
+        },
+        {
+          "type": "raster",
+          "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1ct6Bul4-nCTOb_z7NI8khYENRv-IgC72",
+          "size": 26911005
         }
       ]
     },
@@ -10295,14 +10319,14 @@
         "name": "",
         "label": "All Sierra Nevada high-confidence polygons (GeoPackage)",
         "drive_url": "https://drive.google.com/uc?export=download&id=1ABxqAyIyiez8OTbExaPj1hMEAmguyf_n",
-        "size": 69386240
+        "size": 69459968
       },
       {
         "type": "medium",
         "name": "",
         "label": "All Sierra Nevada medium-confidence polygons (GeoPackage)",
         "drive_url": "https://drive.google.com/uc?export=download&id=1IkidxDZQjz2MYCi2rskmku0cGpTLAcSN",
-        "size": 92000256
+        "size": 92229632
       }
     ],
     "full": {

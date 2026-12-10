@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09",
+  "generated": "2026-12-10",
   "watersheds": {
     "1008000101": {
       "name": "Horse Creek",
@@ -1573,6 +1573,54 @@
         }
       ]
     },
+    "1712000701": {
+      "name": "Twentymile Creek",
+      "forest": "",
+      "products": [
+        {
+          "type": "high",
+          "label": "High-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1lfh5k2fbceB-SZokfb7bGuKNCJK4sglM",
+          "size": 657725
+        },
+        {
+          "type": "medium",
+          "label": "Medium-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1W8XQ_QaltAQbmjjeGaJxYX-seUId-Aj5",
+          "size": 707844
+        },
+        {
+          "type": "raster",
+          "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1wV5qsp_XG_lq5Yiv2-Otxnhy0fSSDzOu",
+          "size": 22521333
+        }
+      ]
+    },
+    "1712000703": {
+      "name": "Deep Creek",
+      "forest": "",
+      "products": [
+        {
+          "type": "high",
+          "label": "High-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1zMi7G5LcyAfuR-NNfQB1pFr6xWBUVW9K",
+          "size": 1034574
+        },
+        {
+          "type": "medium",
+          "label": "Medium-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=11fOljDLR5OVIdFxYbAOO0KTeHOhTvYNx",
+          "size": 1150161
+        },
+        {
+          "type": "raster",
+          "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1l1b8THErf9YjpxoqC1fkxKwhqCgsORRn",
+          "size": 29137951
+        }
+      ]
+    },
     "1801010101": {
       "name": "North Fork Smith River",
       "forest": "Rogue River-Siskiyou National Forests",
@@ -3037,6 +3085,126 @@
         }
       ]
     },
+    "1801020401": {
+      "name": "Fletcher Creek-Boles Creek",
+      "forest": "Modoc National Forest",
+      "products": [
+        {
+          "type": "high",
+          "label": "High-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1gu3WVkoXjIdTRvl8WxgHKq91grwKNfJb",
+          "size": 1823399
+        },
+        {
+          "type": "medium",
+          "label": "Medium-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1jGoDbn92FccRTNEURfzGcbkffA7kCJRI",
+          "size": 1788750
+        },
+        {
+          "type": "raster",
+          "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1tkYgMLWXiXNxjWk18PQv9Ar_Kb7lBAFb",
+          "size": 37827021
+        }
+      ]
+    },
+    "1801020402": {
+      "name": "North Fork Willow Creek-Willow Creek",
+      "forest": "Modoc National Forest",
+      "products": [
+        {
+          "type": "high",
+          "label": "High-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1-qs_DC41K9CzUJ_Kock4q-aJRZXypLij",
+          "size": 682397
+        },
+        {
+          "type": "medium",
+          "label": "Medium-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1eqiEjL-4-HiyRBeTXRtB5z2DV2LAvkuY",
+          "size": 720184
+        },
+        {
+          "type": "raster",
+          "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1oVm4nBYx_Gk_BBxlFZ3q5d5sw08ywnen",
+          "size": 16135395
+        }
+      ]
+    },
+    "1801020403": {
+      "name": "Mowitz Creek-Clear Lake",
+      "forest": "Modoc National Forest",
+      "products": [
+        {
+          "type": "high",
+          "label": "High-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1Xrvi3uf-CHyAOqwu8usXyvWnisHbLFXf",
+          "size": 926356
+        },
+        {
+          "type": "medium",
+          "label": "Medium-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1k7Nqc2260WDtsFfrGGY9o-c2onUiF_yq",
+          "size": 945908
+        },
+        {
+          "type": "raster",
+          "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=11kVwx14qfOkZhk6RQ9tqk1zH6KJKR3k3",
+          "size": 22530153
+        }
+      ]
+    },
+    "1801020404": {
+      "name": "Rock Creek-Lost River",
+      "forest": "",
+      "products": [
+        {
+          "type": "high",
+          "label": "High-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1NPESCc26TWKEFzUnPsIm3cMhhUTo4xvK",
+          "size": 667432
+        },
+        {
+          "type": "medium",
+          "label": "Medium-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1zw0wcpL1Lje7g7US8m79UZqjoPdxd3i5",
+          "size": 955721
+        },
+        {
+          "type": "raster",
+          "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1FcTlVZxcAqhdqtX4eR__RJDcEvx0LzPs",
+          "size": 16466261
+        }
+      ]
+    },
+    "1801020409": {
+      "name": "Mills Creek-Lost River",
+      "forest": "",
+      "products": [
+        {
+          "type": "high",
+          "label": "High-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1vDZ__ZEC0KAM_6yW8CsHXvyFMIuPVoHn",
+          "size": 679758
+        },
+        {
+          "type": "medium",
+          "label": "Medium-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1u2aD8yOSexmEl-xHPuhRBJbMoSJF6yXd",
+          "size": 767480
+        },
+        {
+          "type": "raster",
+          "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1oPl1f1V6VB3di_bI7krboHw5BKZoYsCz",
+          "size": 28557637
+        }
+      ]
+    },
     "1801020410": {
       "name": "Tule Lake",
       "forest": "Modoc National Forest",
@@ -3045,19 +3213,19 @@
           "type": "high",
           "label": "High-confidence polygons (Sierra Nevada model)",
           "drive_url": "https://drive.google.com/uc?export=download&id=1Lz6T1eQYauudE-60lpWK33JIxvC8zkXl",
-          "size": 583501
+          "size": 692503
         },
         {
           "type": "medium",
           "label": "Medium-confidence polygons (Sierra Nevada model)",
           "drive_url": "https://drive.google.com/uc?export=download&id=1R7bu45TWwhnZL8EkPFbClEUo4Xd1_oF8",
-          "size": 519265
+          "size": 748149
         },
         {
           "type": "raster",
           "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
           "drive_url": "https://drive.google.com/uc?export=download&id=1xS1SIPLXpI0tzA5xkTcwu3KHbEch7Mwt",
-          "size": 17980001
+          "size": 18110799
         }
       ]
     },
@@ -3069,19 +3237,19 @@
           "type": "high",
           "label": "High-confidence polygons (Sierra Nevada model)",
           "drive_url": "https://drive.google.com/uc?export=download&id=1u4-TBKxw_lzXmx7AQG4fl0M2EZy-O270",
-          "size": 1588061
+          "size": 1819894
         },
         {
           "type": "medium",
           "label": "Medium-confidence polygons (Sierra Nevada model)",
           "drive_url": "https://drive.google.com/uc?export=download&id=1_acRye2yN4C7Edj5q2jzpM-TfgAptUBT",
-          "size": 1539512
+          "size": 1664445
         },
         {
           "type": "raster",
           "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
           "drive_url": "https://drive.google.com/uc?export=download&id=14YVIQsfSQ7sTtr25shGhhnERaZlBdZai",
-          "size": 42896621
+          "size": 43245563
         }
       ]
     },
@@ -3093,19 +3261,19 @@
           "type": "high",
           "label": "High-confidence polygons (Sierra Nevada model)",
           "drive_url": "https://drive.google.com/uc?export=download&id=1kXqxa9oQRkRq3eyiy5ettaUrcGB_BW3t",
-          "size": 378284
+          "size": 458227
         },
         {
           "type": "medium",
           "label": "Medium-confidence polygons (Sierra Nevada model)",
           "drive_url": "https://drive.google.com/uc?export=download&id=1DGQRhGFUw0sGHS1oSc19qvGCu8oH2Zcp",
-          "size": 376600
+          "size": 519147
         },
         {
           "type": "raster",
           "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
           "drive_url": "https://drive.google.com/uc?export=download&id=1P0VTPVb7Gu6APOsQ7t2iJSYT9ndvjT-j",
-          "size": 15106841
+          "size": 15330452
         }
       ]
     },
@@ -3117,19 +3285,19 @@
           "type": "high",
           "label": "High-confidence polygons (Sierra Nevada model)",
           "drive_url": "https://drive.google.com/uc?export=download&id=1hPo5IcR6p3t-9wVx3ihR_mrC0xUJxq2n",
-          "size": 1214650
+          "size": 1187143
         },
         {
           "type": "medium",
           "label": "Medium-confidence polygons (Sierra Nevada model)",
           "drive_url": "https://drive.google.com/uc?export=download&id=1EsAjgaIbLAetimcKju6kscCqd_ZOkZEV",
-          "size": 1291463
+          "size": 1135627
         },
         {
           "type": "raster",
           "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
           "drive_url": "https://drive.google.com/uc?export=download&id=1TPDjMbf_eXKhKJqkjmVk3qFgC1g5TOEM",
-          "size": 32605985
+          "size": 32850059
         }
       ]
     },
@@ -4537,6 +4705,342 @@
         }
       ]
     },
+    "1802000103": {
+      "name": "Willow Creek-Frontal Goose Lake",
+      "forest": "",
+      "products": [
+        {
+          "type": "high",
+          "label": "High-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1d88qNkQKqYUI7EKyNlZE_FpANzGUVc3K",
+          "size": 509738
+        },
+        {
+          "type": "medium",
+          "label": "Medium-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1MMJC3hLHECCo-itY4Zp3DgdRim6vJi-s",
+          "size": 604683
+        },
+        {
+          "type": "raster",
+          "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1HPcrZFjNdjV4Mdhih5RhxOBNX5TlJ5hm",
+          "size": 25567473
+        }
+      ]
+    },
+    "1802000104": {
+      "name": "Dry Creek-Frontal Goose Lake",
+      "forest": "Modoc National Forest",
+      "products": [
+        {
+          "type": "high",
+          "label": "High-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1QBAhbqwoDw4VI1soyYDmVHKjVF7i068-",
+          "size": 557379
+        },
+        {
+          "type": "medium",
+          "label": "Medium-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=15y0-1Sad2j2aK8v8qea_l1eb22819wd6",
+          "size": 616133
+        },
+        {
+          "type": "raster",
+          "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1GPnTZsNYryabN0wozqLYVf1SBouA8rBZ",
+          "size": 17182695
+        }
+      ]
+    },
+    "1802000201": {
+      "name": "Jess Valley-South Fork Pit River",
+      "forest": "Modoc National Forest",
+      "products": [
+        {
+          "type": "high",
+          "label": "High-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1aCEEwGheFmOQwF-QUDcojP6fAE5WMFEv",
+          "size": 157865
+        },
+        {
+          "type": "medium",
+          "label": "Medium-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1Msfh9-DALkpSS6gHlLIYFPp8ls9cEAhl",
+          "size": 298497
+        },
+        {
+          "type": "raster",
+          "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1jpWFkeryaDUTJh41687Z2pNVdBlPXlPO",
+          "size": 11524055
+        }
+      ]
+    },
+    "1802000202": {
+      "name": "Cedar Creek",
+      "forest": "",
+      "products": [
+        {
+          "type": "high",
+          "label": "High-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1jsLY_apXhKMSIJmle-U6b5ZNj8WeDhnm",
+          "size": 257501
+        },
+        {
+          "type": "medium",
+          "label": "Medium-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1QnELAdlOjTns3DG7VTGoSTEMmZxfEJZP",
+          "size": 420111
+        },
+        {
+          "type": "raster",
+          "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1JzVZc0SrASpjHvtjY9UYpSWPnX9s6Zh9",
+          "size": 13847731
+        }
+      ]
+    },
+    "1802000203": {
+      "name": "Dry Creek-South Fork Pit River",
+      "forest": "Modoc National Forest",
+      "products": [
+        {
+          "type": "high",
+          "label": "High-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1W8zyYVLhmkC55Tzzi-fT-a2tQjcw58yg",
+          "size": 452494
+        },
+        {
+          "type": "medium",
+          "label": "Medium-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1j7yHW60ZnXn6AYygYaNEZZ7MWDUZ6uXg",
+          "size": 667971
+        },
+        {
+          "type": "raster",
+          "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1MseoCr93fzOpfVWXcTdDSBYD7yC1IXLa",
+          "size": 18118417
+        }
+      ]
+    },
+    "1802000204": {
+      "name": "Pine Creek-South Fork Pit River",
+      "forest": "",
+      "products": [
+        {
+          "type": "high",
+          "label": "High-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1pQAhNxKXBjXOD-IjUJgafShQoBpnoTdZ",
+          "size": 995795
+        },
+        {
+          "type": "medium",
+          "label": "Medium-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1uAg1E4IJrATkNiyVF1_qrPkk6umJI7UR",
+          "size": 1231492
+        },
+        {
+          "type": "raster",
+          "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1EJ8820uziuutKyPWa-_nM-yDy9xhmHQg",
+          "size": 24938699
+        }
+      ]
+    },
+    "1802000205": {
+      "name": "Parker Creek",
+      "forest": "Modoc National Forest",
+      "products": [
+        {
+          "type": "high",
+          "label": "High-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=11w6IvmvGGavPbtqAo6Y91SCqTo34uBDc",
+          "size": 134442
+        },
+        {
+          "type": "medium",
+          "label": "Medium-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1S_rg1R-7NtENbfBmwOgB4p3cSotr8_Rf",
+          "size": 238927
+        },
+        {
+          "type": "raster",
+          "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1kH_vjJZP2dMgaXpyGhk4f2W1mPlLwCWG",
+          "size": 8429923
+        }
+      ]
+    },
+    "1802000206": {
+      "name": "North Fork Pit River",
+      "forest": "",
+      "products": [
+        {
+          "type": "high",
+          "label": "High-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1-hNKalZYMJzzeUKeHImUO_cQfEiFXyNi",
+          "size": 395088
+        },
+        {
+          "type": "medium",
+          "label": "Medium-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=11I7oUmrF7nrlOc3sDgQZfUFPolV4vc6S",
+          "size": 528823
+        },
+        {
+          "type": "raster",
+          "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1BYq6FpicwdI0FQ7gOiDb-fN3IF96oLGl",
+          "size": 14366525
+        }
+      ]
+    },
+    "1802000207": {
+      "name": "Big Sage Reservoir-Rattlesnake Creek",
+      "forest": "Modoc National Forest",
+      "products": [
+        {
+          "type": "high",
+          "label": "High-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1mbs5U3FMl2XcLlB6SseMVUc-5bok0FAB",
+          "size": 796209
+        },
+        {
+          "type": "medium",
+          "label": "Medium-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=19RAd0RldbHPQlbN7oOhl8Z-CFROfoZ77",
+          "size": 846375
+        },
+        {
+          "type": "raster",
+          "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1wEBh7s2p17ib2aWi23IpGnMBUd0YMLCR",
+          "size": 21129946
+        }
+      ]
+    },
+    "1802000208": {
+      "name": "Canyon Creek",
+      "forest": "",
+      "products": [
+        {
+          "type": "high",
+          "label": "High-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1uCxNNN8BdApsh5uHqITNHwUnnmRvEXqr",
+          "size": 232651
+        },
+        {
+          "type": "medium",
+          "label": "Medium-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1w5ad29HtRkMHJJVjKQ_92Bnc0AD3bLad",
+          "size": 348143
+        },
+        {
+          "type": "raster",
+          "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1UevNhjEwFB6h62tQjrCSHXCSAxTi7Olr",
+          "size": 9739903
+        }
+      ]
+    },
+    "1802000209": {
+      "name": "Warm Springs Valley-Pit River",
+      "forest": "",
+      "products": [
+        {
+          "type": "high",
+          "label": "High-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=177ebdS7sQgKpUEE156kayuGumZjoXVTp",
+          "size": 495882
+        },
+        {
+          "type": "medium",
+          "label": "Medium-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1B4V1lV17pxH3f2OBwVQHgH7FsIfx2Z36",
+          "size": 685528
+        },
+        {
+          "type": "raster",
+          "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1adPLTtZZaZRmobjSzCLGN3PHlE3TXW5e",
+          "size": 8938980
+        }
+      ]
+    },
+    "1802000210": {
+      "name": "Clover Swale Creek",
+      "forest": "Modoc National Forest",
+      "products": [
+        {
+          "type": "high",
+          "label": "High-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1u1qpOUwYAuG6r6W3RBKVv-tHbdjf469y",
+          "size": 363944
+        },
+        {
+          "type": "medium",
+          "label": "Medium-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1wZahT1J5Va9cHkQGjXxsYQQmbRonSQtw",
+          "size": 432098
+        },
+        {
+          "type": "raster",
+          "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1jprTVPdxHbizWou6bs4qCK5yX5A0kHmB",
+          "size": 10186162
+        }
+      ]
+    },
+    "1802000211": {
+      "name": "Turner Creek",
+      "forest": "Modoc National Forest",
+      "products": [
+        {
+          "type": "high",
+          "label": "High-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1fmbmypaxuvADUM7__oIoZzj_HNejdH9c",
+          "size": 353658
+        },
+        {
+          "type": "medium",
+          "label": "Medium-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=13Yl_sHxhKNNeawnOz-0iXuvQ6811UVQ2",
+          "size": 428902
+        },
+        {
+          "type": "raster",
+          "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1ZnWasT_fLeMre-r3Li04c1M-CFVM56wM",
+          "size": 8283031
+        }
+      ]
+    },
+    "1802000212": {
+      "name": "Blacks Canyon-Pit River",
+      "forest": "Modoc National Forest",
+      "products": [
+        {
+          "type": "high",
+          "label": "High-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1JUVowlyYx7A41ua8njFxcR1JHKooT0LY",
+          "size": 889961
+        },
+        {
+          "type": "medium",
+          "label": "Medium-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1v9vrNJP6A52wrvOtsbo0jDm6FSf41jNN",
+          "size": 1502458
+        },
+        {
+          "type": "raster",
+          "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1Wuh6xRQgN6WLtHaqr_QWkfx0p6LNgO13",
+          "size": 25603761
+        }
+      ]
+    },
     "1802000213": {
       "name": "Taylor Reservoir",
       "forest": "Modoc National Forest",
@@ -4545,19 +5049,139 @@
           "type": "high",
           "label": "High-confidence polygons (Sierra Nevada model)",
           "drive_url": "https://drive.google.com/uc?export=download&id=1tYugMnwZx9jJjE_tA5LKRA1B1lCLl8hs",
-          "size": 1565553
+          "size": 1832097
         },
         {
           "type": "medium",
           "label": "Medium-confidence polygons (Sierra Nevada model)",
           "drive_url": "https://drive.google.com/uc?export=download&id=1jQKo1DZrvmDorupICghtpdtHiFoZb9zz",
-          "size": 1371559
+          "size": 1592777
         },
         {
           "type": "raster",
           "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
           "drive_url": "https://drive.google.com/uc?export=download&id=1us88YYbj4-6YcqrOo-95JOVtcxGGuo2F",
-          "size": 40321281
+          "size": 40740763
+        }
+      ]
+    },
+    "1802000214": {
+      "name": "Cottonwood Creek-Ash Creek",
+      "forest": "",
+      "products": [
+        {
+          "type": "high",
+          "label": "High-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1Xn8eHe-dK24vVh41yii15RoA0-V4pH1V",
+          "size": 338827
+        },
+        {
+          "type": "medium",
+          "label": "Medium-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1T5WwGWJlyUETbelYIUmVGZMT0oThGGBE",
+          "size": 492075
+        },
+        {
+          "type": "raster",
+          "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1amkk_G2hQCE8xSrHe4TZj1NSOyOM6RZB",
+          "size": 17459532
+        }
+      ]
+    },
+    "1802000215": {
+      "name": "Rush Creek-Ash Creek",
+      "forest": "Modoc National Forest",
+      "products": [
+        {
+          "type": "high",
+          "label": "High-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1r9LLPoEwIxlkWOslzGbZh1dM4AtKfk7x",
+          "size": 188609
+        },
+        {
+          "type": "medium",
+          "label": "Medium-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1PBEhwOiyS9zFDN357GEQReCupxzZUc0j",
+          "size": 311442
+        },
+        {
+          "type": "raster",
+          "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1rKa6snDVOj03kQxfLeLJDLf18vvI49HC",
+          "size": 10494881
+        }
+      ]
+    },
+    "1802000216": {
+      "name": "Willow Creek",
+      "forest": "Modoc National Forest",
+      "products": [
+        {
+          "type": "high",
+          "label": "High-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=13s3k9tZ1CpQc6J5eJr0WwYPasmNfIv0q",
+          "size": 134590
+        },
+        {
+          "type": "medium",
+          "label": "Medium-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=16JgywP-9i5KMoUvAnl5KCAYosDyrZdN6",
+          "size": 231147
+        },
+        {
+          "type": "raster",
+          "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=11fUsO-_1ImShZ9fgT1aIcA8EogUUkiMw",
+          "size": 8321153
+        }
+      ]
+    },
+    "1802000217": {
+      "name": "Butte Creek-Ash Creek",
+      "forest": "",
+      "products": [
+        {
+          "type": "high",
+          "label": "High-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1WjW7rh7moxbi6bCjuJSrAwEjxLBVDb61",
+          "size": 734066
+        },
+        {
+          "type": "medium",
+          "label": "Medium-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=17JLq1bWY-_Ada0jfRaznUwF2i1899Li4",
+          "size": 866282
+        },
+        {
+          "type": "raster",
+          "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1jV-ybG6EcfGgNaGDk-xcadU9V3psVBXi",
+          "size": 13189455
+        }
+      ]
+    },
+    "1802000218": {
+      "name": "Juniper Creek",
+      "forest": "Modoc National Forest",
+      "products": [
+        {
+          "type": "high",
+          "label": "High-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1YafLjIJ51_oKSBg1QfG5gOENmjvigHml",
+          "size": 275761
+        },
+        {
+          "type": "medium",
+          "label": "Medium-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1dviYGT47RIgTWyHUcfFyTXodD6A_NU8S",
+          "size": 333734
+        },
+        {
+          "type": "raster",
+          "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1oG6ytSxBWNzwumNZxbsPJixvmcDsDbUn",
+          "size": 8971373
         }
       ]
     },
@@ -4569,19 +5193,19 @@
           "type": "high",
           "label": "High-confidence polygons (Sierra Nevada model)",
           "drive_url": "https://drive.google.com/uc?export=download&id=1lTgujFEE3J1Xd7GpvbqJBFE4b_kLM2mf",
-          "size": 340077
+          "size": 603175
         },
         {
           "type": "medium",
           "label": "Medium-confidence polygons (Sierra Nevada model)",
           "drive_url": "https://drive.google.com/uc?export=download&id=1kxGNO6pcwBpLXKZqmUzYLmQloWHf8kkN",
-          "size": 244512
+          "size": 795427
         },
         {
           "type": "raster",
           "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
           "drive_url": "https://drive.google.com/uc?export=download&id=13MoxwioNXCOk_ugql9TJHmyK0AawJmMd",
-          "size": 14848869
+          "size": 15039755
         }
       ]
     },
@@ -4641,19 +5265,19 @@
           "type": "high",
           "label": "High-confidence polygons (Sierra Nevada model)",
           "drive_url": "https://drive.google.com/uc?export=download&id=1pJlcHz7oUBlHoFIaG_8kjfMnUSdlWNlb",
-          "size": 1055672
+          "size": 1199371
         },
         {
           "type": "medium",
           "label": "Medium-confidence polygons (Sierra Nevada model)",
           "drive_url": "https://drive.google.com/uc?export=download&id=1NgGMvU5MO3JAqxcsaJb9kCtJ3g40Rp3T",
-          "size": 931988
+          "size": 1178225
         },
         {
           "type": "raster",
           "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
           "drive_url": "https://drive.google.com/uc?export=download&id=1kowomj0S2eA6077t0_M8IbYZGt1bRIps",
-          "size": 28443633
+          "size": 28694963
         }
       ]
     },
@@ -4761,19 +5385,19 @@
           "type": "high",
           "label": "High-confidence polygons (Sierra Nevada model)",
           "drive_url": "https://drive.google.com/uc?export=download&id=1iWH37Gp2hbXMbUKeH6j0GeJbCrvi7n7Z",
-          "size": 509395
+          "size": 632140
         },
         {
           "type": "medium",
           "label": "Medium-confidence polygons (Sierra Nevada model)",
           "drive_url": "https://drive.google.com/uc?export=download&id=1UMqPnJvwRpFyWXL7V4u7lserSHLhYcwo",
-          "size": 544263
+          "size": 971007
         },
         {
           "type": "raster",
           "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
           "drive_url": "https://drive.google.com/uc?export=download&id=1JIo7Zs9PTf7xlsXD74DEwn8J5v_MLjgG",
-          "size": 20235531
+          "size": 20679371
         }
       ]
     },
@@ -9907,6 +10531,126 @@
         }
       ]
     },
+    "1808000101": {
+      "name": "Upper Alkali Lake",
+      "forest": "",
+      "products": [
+        {
+          "type": "high",
+          "label": "High-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=14Tvibzm-Kyez_jj0d9wGLlXqYquFQa7s",
+          "size": 809557
+        },
+        {
+          "type": "medium",
+          "label": "Medium-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1iv3Z2s62u_QMe9LhyXWvdK7_p_mBSN9v",
+          "size": 770344
+        },
+        {
+          "type": "raster",
+          "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1gUlLLXph_XPXeUtF7eAqE6kUlV9ht48L",
+          "size": 32670597
+        }
+      ]
+    },
+    "1808000102": {
+      "name": "Middle Alkali Lake",
+      "forest": "",
+      "products": [
+        {
+          "type": "high",
+          "label": "High-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1nzs4IGfHqaOpd1P4gEGdj0HWZLoJo_WF",
+          "size": 989421
+        },
+        {
+          "type": "medium",
+          "label": "Medium-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1eeIjGDhe7HmWmtR4rdeKYxtZINzbTJis",
+          "size": 1042854
+        },
+        {
+          "type": "raster",
+          "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=10Urn9ltiVaTQuvb1o-mcB_fAEuAUGXlz",
+          "size": 39949269
+        }
+      ]
+    },
+    "1808000103": {
+      "name": "Lower Alkali Lake",
+      "forest": "",
+      "products": [
+        {
+          "type": "high",
+          "label": "High-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1kSGRwGTohBDPkOYOV1_ehmBvpwLz6Kit",
+          "size": 524146
+        },
+        {
+          "type": "medium",
+          "label": "Medium-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1N2Z2h2kZ7S52hMqzdS7FEzYtsBcnmxS1",
+          "size": 525550
+        },
+        {
+          "type": "raster",
+          "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1qZ8YR2Zr7ZfCOVrc7LJK4XaExHfXeWtE",
+          "size": 22138517
+        }
+      ]
+    },
+    "1808000201": {
+      "name": "Cold Spring Creek-Madeline Plains",
+      "forest": "",
+      "products": [
+        {
+          "type": "high",
+          "label": "High-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1pRlUy-ZStkHniPBnk6hLkurrapjlB72O",
+          "size": 785739
+        },
+        {
+          "type": "medium",
+          "label": "Medium-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1ZIlk3R6KLNkHvIwDlHxYEnLxqL7DftUR",
+          "size": 862325
+        },
+        {
+          "type": "raster",
+          "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1UO345Y2B7cF7P3B3fhie8kyTSU4MJcqk",
+          "size": 35109318
+        }
+      ]
+    },
+    "1808000203": {
+      "name": "Dry Valley-Grasshopper Valley",
+      "forest": "",
+      "products": [
+        {
+          "type": "high",
+          "label": "High-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1zVlHr2RrQ0RjRCPXzB948Qj0hADorey2",
+          "size": 318894
+        },
+        {
+          "type": "medium",
+          "label": "Medium-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1H8BxeiszOoAW8_NmJw78M1X9q0jYwPfv",
+          "size": 359996
+        },
+        {
+          "type": "raster",
+          "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1E5la4d66MPW6L9jWN5Nq3WSgT7KSnFgb",
+          "size": 13642731
+        }
+      ]
+    },
     "1808000301": {
       "name": "Upper Pine Creek",
       "forest": "Lassen National Forest",
@@ -10319,14 +11063,14 @@
         "name": "",
         "label": "All Sierra Nevada high-confidence polygons (GeoPackage)",
         "drive_url": "https://drive.google.com/uc?export=download&id=1ABxqAyIyiez8OTbExaPj1hMEAmguyf_n",
-        "size": 69459968
+        "size": 84414464
       },
       {
         "type": "medium",
         "name": "",
         "label": "All Sierra Nevada medium-confidence polygons (GeoPackage)",
-        "drive_url": "https://drive.google.com/uc?export=download&id=1IkidxDZQjz2MYCi2rskmku0cGpTLAcSN",
-        "size": 92229632
+        "drive_url": "https://drive.google.com/file/d/1IkidxDZQjz2MYCi2rskmku0cGpTLAcSN/view",
+        "size": 106283008
       }
     ],
     "full": {

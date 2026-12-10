@@ -9,27 +9,61 @@
 # lookup data.frame (huc10, name, forest) for the manifest step.
 # ===========================================================================
 
-# Fetch HUC10 polygons from the national WBD REST service, in batches.
-.fetch_wbd <- function(hucs) {
+# Fetch HUC10 polygons: first from local WBD geodatabases (WBD_LOCAL_DIRS, one
+# per HU2 region), then the rest from the national WBD REST service in batches,
+# with retries. Returns huc10, name, areasqkm in EPSG:4326, or NULL.
+.fetch_wbd_local <- function(hucs) {
+  got <- list()
+  dirs <- if (exists("WBD_LOCAL_DIRS")) WBD_LOCAL_DIRS else character(0)
+  for (r in unique(substr(hucs, 1, 2))) {
+    hr <- hucs[substr(hucs, 1, 2) == r]
+    for (d in dirs) {
+      g <- file.path(d, sprintf("WBD_%s_HU2_GDB", r), sprintf("WBD_%s_HU2_GDB.gdb", r))
+      if (!dir.exists(g)) next
+      q <- sprintf("SELECT huc10, name, areasqkm FROM WBDHU10 WHERE huc10 IN (%s)",
+                   paste(sprintf("'%s'", hr), collapse = ","))
+      x <- tryCatch(st_read(g, query = q, quiet = TRUE), error = function(e) NULL)
+      if (is.null(x) || !nrow(x)) next
+      x <- st_transform(x, 4326)
+      st_geometry(x) <- "geometry"
+      cat(sprintf("  WBD local %s: %d/%d requested\n", basename(g), nrow(x), length(hr)))
+      got[[length(got) + 1]] <- x[, c("huc10", "name", "areasqkm")]
+      break
+    }
+  }
+  if (!length(got)) return(NULL)
+  do.call(rbind, got)
+}
+
+.fetch_wbd <- function(hucs, tries = 4L) {
   suppressPackageStartupMessages(library(sf))
   got <- list()
+  loc <- .fetch_wbd_local(hucs)
+  if (!is.null(loc)) {
+    got[[1]] <- loc
+    hucs <- setdiff(hucs, loc$huc10)
+  }
   batches <- split(hucs, ceiling(seq_along(hucs) / WBD_BATCH))
   for (b in seq_along(batches)) {
     ids   <- paste(sprintf("'%s'", batches[[b]]), collapse = ",")
     where <- utils::URLencode(sprintf("huc10 IN (%s)", ids), reserved = TRUE)
     url   <- sprintf("%s?where=%s&outFields=huc10,name,areasqkm&returnGeometry=true&outSR=4326&f=geojson",
                      WBD_HUC10_QUERY, where)
-    tmp <- tempfile(fileext = ".geojson")
-    ok <- tryCatch({
-      utils::download.file(url, tmp, quiet = TRUE, mode = "wb"); TRUE
-    }, error = function(e) { cat("  WBD batch", b, "download failed:", conditionMessage(e), "\n"); FALSE })
-    if (ok) {
-      x <- tryCatch(st_read(tmp, quiet = TRUE), error = function(e) NULL)
-      if (!is.null(x) && nrow(x)) got[[length(got) + 1]] <- x[, c("huc10", "name", "areasqkm")]
+    x <- NULL
+    for (i in seq_len(tries)) {
+      tmp <- tempfile(fileext = ".geojson")
+      ok <- tryCatch({
+        utils::download.file(url, tmp, quiet = TRUE, mode = "wb"); TRUE
+      }, error = function(e) { cat("  WBD batch", b, "try", i, "failed:", conditionMessage(e), "\n"); FALSE })
+      if (ok) x <- tryCatch(st_read(tmp, quiet = TRUE), error = function(e) NULL)
+      unlink(tmp)
+      if (!is.null(x) && nrow(x)) break
+      x <- NULL
+      if (i < tries) Sys.sleep(c(20, 60, 180)[min(i, 3)])
     }
-    unlink(tmp)
+    if (!is.null(x)) got[[length(got) + 1]] <- x[, c("huc10", "name", "areasqkm")]
     cat(sprintf("  WBD batch %d/%d: %d/%d requested\n", b, length(batches),
-                if (ok && !is.null(x)) nrow(x) else 0L, length(batches[[b]])))
+                if (!is.null(x)) nrow(x) else 0L, length(batches[[b]])))
   }
   if (!length(got)) return(NULL)
   do.call(rbind, got)

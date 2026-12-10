@@ -84,6 +84,8 @@ if (length(to_fetch)) {
   w <- .fetch_wbd(to_fetch)
   if (is.null(w) || !nrow(w)) stop("WBD returned no geometry for new HUCs: ", paste(to_fetch, collapse = ", "))
   w$huc10 <- as.character(w$huc10)
+  miss <- setdiff(to_fetch, w$huc10)
+  if (length(miss)) stop("WBD returned no geometry for: ", paste(miss, collapse = ", "))
   w$core  <- FALSE                                   # new watersheds are not training
   forests <- .forest_lookup(w)
   w_simp  <- ms_simplify(w, keep = BOUNDARY_SIMPLIFY_KEEP, method = "vis", keep_shapes = TRUE, explode = FALSE)

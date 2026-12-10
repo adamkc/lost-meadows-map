@@ -75,6 +75,9 @@ USFS_FOREST_QUERY <- "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_Forest
 # of published HUC10s, incl. non-Sierra outliers (OR/CO/WA). No extra package.
 WBD_HUC10_QUERY <- "https://hydro.nationalmap.gov/arcgis/rest/services/wbd/MapServer/5/query"
 WBD_BATCH       <- 75      # HUC10s per REST request (keeps URL length safe)
+# Local copies of the same WBD (2024-08-15 load), one WBD_<NN>_HU2_GDB per HU2
+# region. Read before REST, which returns 504s for minutes at a time.
+WBD_LOCAL_DIRS  <- c("Z:/GIS Data/Vector Data/WatershedBoundaries/WBD_HU2_2026/unzipped")
 
 # ---- Feature toggles -------------------------------------------------------
 INCLUDE_LOCAL        <- TRUE    # ~63 watersheds also have a per-watershed "local" model

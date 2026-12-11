@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10",
+  "generated": "2026-12-11",
   "watersheds": {
     "1008000101": {
       "name": "Horse Creek",
@@ -1042,6 +1042,30 @@
           "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
           "drive_url": "https://drive.google.com/uc?export=download&id=1gUSSFPBqtBe8HC9hDeHKz9PU_wsi05m-",
           "size": 42290311
+        }
+      ]
+    },
+    "1706020801": {
+      "name": "Johnson Creek",
+      "forest": "Boise National Forest",
+      "products": [
+        {
+          "type": "high",
+          "label": "High-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1mkhPUqkasMS3wzrZ31kr7GDuJl3ungd9",
+          "size": 220931
+        },
+        {
+          "type": "medium",
+          "label": "Medium-confidence polygons (Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=15bnBERCltqOYm9Udxi9pIgZKnxqU0pGL",
+          "size": 360020
+        },
+        {
+          "type": "raster",
+          "label": "Prediction raster (GeoTIFF, Sierra Nevada model)",
+          "drive_url": "https://drive.google.com/uc?export=download&id=1C7bCiLc_MVj7if-d9JPEE42Ft12BYfBf",
+          "size": 20673687
         }
       ]
     },
@@ -11063,14 +11087,14 @@
         "name": "",
         "label": "All Sierra Nevada high-confidence polygons (GeoPackage)",
         "drive_url": "https://drive.google.com/uc?export=download&id=1ABxqAyIyiez8OTbExaPj1hMEAmguyf_n",
-        "size": 84414464
+        "size": 84606976
       },
       {
         "type": "medium",
         "name": "",
         "label": "All Sierra Nevada medium-confidence polygons (GeoPackage)",
         "drive_url": "https://drive.google.com/file/d/1IkidxDZQjz2MYCi2rskmku0cGpTLAcSN/view",
-        "size": 106283008
+        "size": 106590208
       }
     ],
     "full": {
